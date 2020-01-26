@@ -30,7 +30,7 @@ Here's a list of todos, every help is appreciated.
 
 ## Miney portable distribution
 - [ ] Release a miney distribution for windows
-  - [ ] Release a launcher (a start application for minetest and idle)
+  - [x] ~Release a launcher (a start application for minetest and idle)~
   - [ ] Add minetest mods for:
     - [ ] Animals/Mobs
     - [ ] Creative/survival mode switching
