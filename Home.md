@@ -24,9 +24,10 @@ Here's a list of todos, every help is appreciated.
 - [ ] bulk node setter
 - [ ] vector node setter
 
-## Documentation (HEIGHT PRIORITY)
-- [ ] Readthedocs doesn't render autoclass
+## Documentation
+- [x] ~Readthedocs doesn't render autoclass~
 - [ ] Installation instructions for different OS
+- [ ] Examples everywhere
 
 ## Miney portable distribution
 - [ ] Release a miney distribution for windows
