@@ -17,8 +17,8 @@ Here's a list of todos, every help is appreciated.
 - [ ] setup.py commands: upload to pypi
 
 ### Player
-- [ ] player fly mode
-- [ ] Add items/tools to inventory
+- [x] ~player fly mode~
+- [x] ~Add items/tools to inventory~
 
 ### Node
 - [ ] bulk node setter
