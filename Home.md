@@ -21,7 +21,7 @@ Here's a list of todos, every help is appreciated.
 - [x] ~Add items/tools to inventory~
 
 ### Node
-- [ ] bulk node setter
+- [x] ~bulk node setter~
 - [ ] vector node setter
 
 ## Documentation
